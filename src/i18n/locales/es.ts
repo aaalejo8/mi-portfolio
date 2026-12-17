@@ -116,6 +116,7 @@ export const es: Dictionary = {
     identity: [
       "Desarrollador de Software en Once TV Salta (2024–2026)",
       "Full-stack developer",
+      "Certificación Avanzada Full Stack — ITBA",
       "Python Essentials 2 — Cisco Networking Academy",
       "Inglés B1",
       "UCASAL — Ingeniería Informática (en curso)",
@@ -262,6 +263,14 @@ export const es: Dictionary = {
           "Formación en programación, estructuras de datos, algoritmos, bases de datos, ingeniería de software y gestión de proyectos informáticos.",
           "Formación complementaria en Full Stack, IA y tecnologías modernas.",
         ],
+      },
+      {
+        date: "Dic 2026",
+        title: "Certificación Avanzada en Full Stack Developer",
+        subtitle: "ITBA — Instituto Tecnológico de Buenos Aires · 306 horas",
+        bullets: [],
+        credentialUrl: "https://v.pok.tech/r/b6b7017b-5bab-4c79-acab-227d43b35589",
+        credentialLabel: "Ver certificado ↗",
       },
       {
         date: "",
